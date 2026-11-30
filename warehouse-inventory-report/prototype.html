@@ -1982,7 +1982,7 @@
   ];
   function lazadaBase(extra) {
     const row = Object.assign({
-      newQuantity: "-", matchRuleId: "", site: "Lazada-SG", warehouse: "Lel SG-Crossborder FC",
+      newQuantity: "-", matchRuleId: "", site: "Lazada-SG", warehouse: "Lazada新加坡官方仓",
       localDate: "2026-10-31", systemSku: "", sellable: "", scene: "", bizType: "",
       generateDoc: "", docCategory: "", docType: "", dailySummary: "", docNo: "",
       parsedDone: "否", parseAbnormal: "否", parseAbnormalReason: "",
@@ -2003,15 +2003,22 @@
     lazadaBase({ fulfillmentSku: "3178287684_SGAMZ-21616123866", sellerSku: "S821BK", fulfillmentSkuName: "【Mini】SHOKZ S821 OpenRun Pro 2 Mini Bone Conduction Sports Headphones, Open-Ear Wireless Earphones w", shopName: "SG-Shokz Store", processType: "其他出库", qty: -2 }),
     lazadaBase({ fulfillmentSku: "3178287684_SGAMZ-21616123866", sellerSku: "S821BK", fulfillmentSkuName: "【Mini】SHOKZ S821 OpenRun Pro 2 Mini Bone Conduction Sports Headphones, Open-Ear Wireless Earphones w", shopName: "SG-Shokz Store", processType: "期末可售", qty: 1 }),
     lazadaBase({ fulfillmentSku: "3178287684_SGAMZ-21616123866", sellerSku: "S821BK", fulfillmentSkuName: "【Mini】SHOKZ S821 OpenRun Pro 2 Mini Bone Conduction Sports Headphones, Open-Ear Wireless Earphones w", shopName: "SG-Shokz Store", processType: "期末不可售", qty: 1 })
+    ,lazadaBase({ fulfillmentSku: "3178287684_SGAMZ-21616123866", sellerSku: "S821BK-MY", fulfillmentSkuName: "【Mini】SHOKZ S821 OpenRun Pro 2 Mini Bone Conduction Sports Headphones", shopName: "MY-Shokz Store", warehouse: "Lazada马来西亚海外仓", site: "Lazada-MY", processType: "备货接收", qty: 12, scene: "备货", bizType: "备货接收", generateDoc: "是", docCategory: "其他出入库单", docType: "其他入库单", parsedDone: "是" }),
+    lazadaBase({ fulfillmentSku: "3178287684_SGAMZ-21616123866", sellerSku: "S821BK-PH", fulfillmentSkuName: "【Mini】SHOKZ S821 OpenRun Pro 2 Mini Bone Conduction Sports Headphones", shopName: "PH-Shokz Store", warehouse: "Lazada菲律宾海外仓", site: "Lazada-PH", processType: "销售出库", qty: -8, scene: "销售", bizType: "销售出库", generateDoc: "是", docCategory: "其他出入库单", docType: "其他出库单", parsedDone: "是" })
   ];
   const LAZADA_DETAIL_ROWS = [
-    lazadaBase({ fulfillmentSku: "13761147661_SGAMZ-124724135590", sellerSku: "E320WT", warehouseName: "Lel SG-Crossborder FC", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "173586889465000", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:11", processType: "Fulfillment Outbound", qty: -13, parsedDone: "是" }),
-    lazadaBase({ fulfillmentSku: "3550689188_SGAMZ-23443534556", sellerSku: "8020100009", warehouseName: "Lel SG-Crossborder FC", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "173605642264231", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:11", processType: "Fulfillment Outbound", qty: -10, parsedDone: "是" }),
-    lazadaBase({ fulfillmentSku: "2373504558_SGAMZ-13887276152", sellerSku: "S803BK", warehouseName: "Lel SG-Crossborder FC", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "175155107450628", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:09", processType: "Fulfillment Outbound", qty: -5, parsedDone: "是" })
+    lazadaBase({ fulfillmentSku: "13761147661_SGAMZ-124724135590", sellerSku: "E320WT", warehouseName: "Lazada新加坡官方仓", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "173586889465000", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:11", processType: "Fulfillment Outbound", qty: -13, parsedDone: "是" }),
+    lazadaBase({ fulfillmentSku: "3550689188_SGAMZ-23443534556", sellerSku: "8020100009", warehouseName: "Lazada新加坡官方仓", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "173605642264231", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:11", processType: "Fulfillment Outbound", qty: -10, parsedDone: "是" }),
+    lazadaBase({ fulfillmentSku: "2373504558_SGAMZ-13887276152", sellerSku: "S803BK", warehouseName: "Lazada新加坡官方仓", warehouseCode: "OMS-LAZADA-SG-W-4", inventoryType: "GOOD", orderCode: "175155107450628", marketPlace: "SG-Shokz Store", operateTime: "2026-10-31 16:23:09", processType: "Fulfillment Outbound", qty: -5, parsedDone: "是" }),
+    lazadaBase({ fulfillmentSku: "13761147661_SGAMZ-124724135590", sellerSku: "E320WT-MY", warehouseName: "Lazada马来西亚海外仓", warehouse: "Lazada马来西亚海外仓", warehouseCode: "OMS-LAZADA-MY-W-2", inventoryType: "GOOD", orderCode: "173586889465101", marketPlace: "MY-Shokz Store", operateTime: "2026-10-31 15:18:11", processType: "Fulfillment Outbound", qty: -7, site: "Lazada-MY", parsedDone: "是" }),
+    lazadaBase({ fulfillmentSku: "3550689188_SGAMZ-23443534556", sellerSku: "8020100009-PH", warehouseName: "Lazada菲律宾海外仓", warehouse: "Lazada菲律宾海外仓", warehouseCode: "OMS-LAZADA-PH-W-1", inventoryType: "GOOD", orderCode: "173605642264332", marketPlace: "PH-Shokz Store", operateTime: "2026-10-31 14:06:25", processType: "Fulfillment Outbound", qty: -4, site: "Lazada-PH", parsedDone: "是" })
   ];
 
   function stkLocalLine(month, sku, scene, report, system) {
     return { month: month, sku: sku, name: sku, warehouse: "韩国Coupang本土店仓", scene: scene, adjustable: true, generationError: "", report: report, system: system, opening: "", flow: "", closing: "" };
+  }
+  function stkLazadaLine(warehouse, month, sku, scene, report, system) {
+    return { month: month, sku: sku, name: sku, warehouse: warehouse, scene: scene, adjustable: true, generationError: "", report: report, system: system, opening: "", flow: "", closing: "" };
   }
   function stkOverseasLine(warehouse, month, sku, opening, flow, closing) {
     return { month: month, sku: sku, name: sku, warehouse: warehouse, scene: "", adjustable: true, generationError: "", report: "", system: "", opening: opening, flow: flow, closing: closing };
@@ -2045,6 +2052,8 @@
     menuOpen: { sales: true, coupang: true, amazon: false, lazada: true, finance: false, ship: false, io: true, whset: false, stocktake: true },
     stk: {
       results: [
+        { id: "202610-Lazada-A-0", letter: "A", seq: 0, platform: "Lazada", warehouse: "Lazada新加坡官方仓", month: "2026-10", type: "lzsg", status: "待生成单据", created: "2026-10-31 17:20:11", pending: 2, rows: [stkLazadaLine("Lazada新加坡官方仓", "2026-10", "S821BK", "备货接收", 20, 16), stkLazadaLine("Lazada新加坡官方仓", "2026-10", "S821BK", "销售出库", -12, -10)], siteSummaryCondition: "是", generationAttempt: false, generatedDocumentCount: 0, generationRunning: false },
+        { id: "202610-Lazada-B-0", letter: "B", seq: 0, platform: "Lazada", warehouse: "Lazada马来西亚海外仓", month: "2026-10", type: "lzmy", status: "已完成", created: "2026-10-31 16:12:33", pending: 0, rows: [stkLazadaLine("Lazada马来西亚海外仓", "2026-10", "S821BK-MY", "备货接收", 12, 9), stkLazadaLine("Lazada马来西亚海外仓", "2026-10", "S821BK-MY", "销售出库", -7, -5)], siteSummaryCondition: "是", generationAttempt: true, generatedDocumentCount: 2, generationRunning: false },
         { id: "202608-Coupang-B-0", letter: "B", seq: 0, platform: "Coupang", warehouse: "韩国Coupang海外1店仓", month: "2026-08", type: "o1", status: "已完成", created: "2026-08-31 18:20:11", pending: 0, rows: [stkOverseasLine("韩国Coupang海外1店仓", "2026-08", "S700-ST-BL-KR-615-REF", 19, -5, 10), stkOverseasLine("韩国Coupang海外1店仓", "2026-08", "E310-ST-GY-KR-615", 41, -8, 30)], siteSummaryCondition: "是", generationAttempt: true, generatedDocumentCount: 2, generationRunning: false },
         { id: "202608-Coupang-A-0", letter: "A", seq: 0, platform: "Coupang", warehouse: "韩国Coupang本土店仓", month: "2026-08", type: "local", status: "待生成单据", created: "2026-08-31 17:06:42", pending: 3, rows: [stkLocalLine("2026-08", "C120-AC-BK-KR-801", "调拨入库", 8, 6), stkLocalLine("2026-08", "C120-AC-BK-KR-803", "调拨入库", 14, 10), stkLocalLine("2026-08", "E310-ST-GY-KR-802", "销售出库", -5, -2)], siteSummaryCondition: "是", generationAttempt: false, generatedDocumentCount: 0, generationRunning: false },
         { id: "202607-Coupang-C-0", letter: "C", seq: 0, platform: "Coupang", warehouse: "韩国Coupang海外2店仓", month: "2026-07", type: "o2", status: "生成失败", created: "2026-07-31 16:40:08", pending: 3, rows: [stkOverseasLine("韩国Coupang海外2店仓", "2026-07", "E310-ST-GY-KR-646", 647, 45, 694), stkOverseasLine("韩国Coupang海外2店仓", "2026-07", "S820-ST-BK-KR-646", 80, -10, 68), stkOverseasLine("韩国Coupang海外2店仓", "2026-07", "T520-ST-WT-KR-646", 36, 1, 39)], siteSummaryCondition: "是", generationAttempt: true, generatedDocumentCount: 1, generationRunning: false },
@@ -2592,6 +2601,8 @@
     if (tableKey === "summary") return state.summaryRows;
     if (tableKey === "coupangDomesticInventory") return state.cdiRows;
     if (tableKey === "coupangGlobalInventory") return state.cgiRows;
+    if (tableKey === "lazadaSummaryInventory") return state.lazadaSummaryRows;
+    if (tableKey === "lazadaDetailInventory") return state.lazadaDetailRows;
     if (tableKey === "config") return state.configRows;
     return [];
   }
@@ -2619,6 +2630,9 @@
     if (key === "actions") return 168;
     if (key === "ruleId" || key === "matchRuleId") return 120;
     if (key === "status") return 88;
+    if (key === "processType" && (tableKey === "lazadaSummaryInventory" || tableKey === "lazadaDetailInventory")) {
+      return Math.max(150, autoDocColWidth(label, key, tableKey));
+    }
     if (key === "docType" || key === "docCategory" || key === "docNo" || key === "processType") return autoDocColWidth(label, key, tableKey);
     if (key === "warehouse") return 168;
     let w = textWidthPx(label);
@@ -3773,6 +3787,17 @@
     { type: "o2", site: "Coupang-CGF2", warehouse: "韩国Coupang海外2店仓", month: "2026-08", sku: "T520-ST-WT-KR-646", closing: 39 },
     { type: "o2", site: "Coupang-CGF2", warehouse: "韩国Coupang海外2店仓", month: "2026-08", sku: "S820-ST-BK-KR-646", closing: 68 }
   ];
+  const STK_LAZADA = [
+    { type: "lzsg", site: "Lazada-SG", warehouse: "Lazada新加坡官方仓", month: "2026-10", sku: "S821BK", name: "SHOKZ S821 OpenRun Pro 2 Mini", scenes: [
+      ["期初可售", 5, false], ["备货接收", 20, true], ["销售出库", -12, true], ["期末可售", 13, false]
+    ]},
+    { type: "lzmy", site: "Lazada-MY", warehouse: "Lazada马来西亚海外仓", month: "2026-10", sku: "S821BK-MY", name: "SHOKZ S821 OpenRun Pro 2 Mini", scenes: [
+      ["期初可售", 8, false], ["备货接收", 12, true], ["销售出库", -7, true], ["期末可售", 13, false]
+    ]},
+    { type: "lzph", site: "Lazada-PH", warehouse: "Lazada菲律宾海外仓", month: "2026-10", sku: "8020100009-PH", name: "Lazada 菲律宾站演示货品", scenes: [
+      ["期初可售", 6, false], ["备货接收", 10, true], ["销售出库", -4, true], ["期末可售", 12, false]
+    ]}
+  ];
 
   function stkVal(id) {
     const el = $(id);
@@ -3797,8 +3822,15 @@
     const m = date.getMonth() + 1;
     return date.getFullYear() + "-" + (m < 10 ? "0" + m : m);
   }
+  function isStkLocalType(type) {
+    return type === "local" || type === "lzsg" || type === "lzmy" || type === "lzph";
+  }
   function stkWhName(type) {
-    return type === "local" ? "韩国Coupang本土店仓" : type === "o1" ? "韩国Coupang海外1店仓" : "韩国Coupang海外2店仓";
+    if (type === "local") return "韩国Coupang本土店仓";
+    if (type === "lzsg") return "Lazada新加坡官方仓";
+    if (type === "lzmy") return "Lazada马来西亚海外仓";
+    if (type === "lzph") return "Lazada菲律宾海外仓";
+    return type === "o1" ? "韩国Coupang海外1店仓" : "韩国Coupang海外2店仓";
   }
   function stkSigned(n) {
     const cls = n > 0 ? "num-pos" : n < 0 ? "num-neg" : "num-zero";
@@ -3825,14 +3857,15 @@
     }, 0);
   }
   function stkBaseRows(type) {
-    if (type === "local") {
+    if (isStkLocalType(type)) {
       const rows = [];
-      STK_LOCAL.forEach(function (src) {
+      const sources = type === "local" ? STK_LOCAL : STK_LAZADA.filter(function (src) { return src.type === type; });
+      sources.forEach(function (src) {
         src.scenes.forEach(function (scene) {
           const report = scene[1];
-          const system = scene[2] ? stkRegularImpact(src.month, "韩国Coupang本土店仓", src.sku, STK_BIZ[scene[0]]) : 0;
+          const system = scene[2] ? (type === "local" ? stkRegularImpact(src.month, "韩国Coupang本土店仓", src.sku, STK_BIZ[scene[0]]) : (scene[4] || 0)) : 0;
           rows.push({
-            month: src.month, sku: src.sku, name: src.name, warehouse: "韩国Coupang本土店仓", scene: scene[0],
+            month: src.month, sku: src.sku, name: src.name, warehouse: type === "local" ? "韩国Coupang本土店仓" : src.warehouse, scene: scene[0],
             adjustable: scene[2], generationError: scene[3] || "", report: report, system: system,
             opening: "", flow: "", closing: ""
           });
@@ -3856,7 +3889,7 @@
   function stkOtherImpact(type, row) {
     return state.stk.docs.filter(function (doc) {
       if (doc.status !== "已审核" || doc.documentDate.indexOf(row.month) !== 0 || doc.warehouse !== row.warehouse) return false;
-      if (type === "local") return doc.secondScene === row.scene || doc.items.some(function (item) { return item.scene === row.scene; });
+      if (isStkLocalType(type)) return doc.secondScene === row.scene || doc.items.some(function (item) { return item.scene === row.scene; });
       return true;
     }).reduce(function (sum, doc) {
       const sign = doc.documentType === "其他入库单" ? 1 : -1;
@@ -3869,7 +3902,7 @@
   }
   function stkApplyImpact(type, row) {
     const impact = stkOtherImpact(type, row);
-    if (type === "local") {
+    if (isStkLocalType(type)) {
       const system = row.system + impact;
       const diff = row.report - system;
       return Object.assign({}, row, { system: system, diff: diff, direction: stkAdjustDirection(diff, row.adjustable) });
@@ -3893,10 +3926,14 @@
     return "<tr><th>站点</th><th>仓库</th><th>当地店铺日期</th><th>系统SKU</th><th>业务分类</th><th class=\"num\">报告流水数量</th><th class=\"num\">系统流水数量</th><th class=\"num\">报告期初数量</th><th class=\"num\">报告期末数量</th><th class=\"num\">系统期末数量</th><th class=\"num\">差异数量</th><th>调整单据类型</th></tr>";
   }
   function stkSite(type) {
-    return type === "local" ? "Coupang本土-KR" : type === "o1" ? "Coupang-CGF1" : "Coupang-CGF2";
+    if (type === "local") return "Coupang本土-KR";
+    if (type === "lzsg") return "Lazada-SG";
+    if (type === "lzmy") return "Lazada-MY";
+    if (type === "lzph") return "Lazada-PH";
+    return type === "o1" ? "Coupang-CGF1" : "Coupang-CGF2";
   }
   function renderStocktakeTable(rows, type, reconciled, showReport) {
-    const isLocal = type === "local";
+    const isLocal = isStkLocalType(type);
     if (!rows.length) return '<tr><td colspan="12"><div class="empty">未查询到符合条件的数据</div></td></tr>';
     return rows.map(function (row) {
       const site = stkSite(type);
@@ -3975,6 +4012,23 @@
   function stkMonthField(id, value) {
     return '<input id="' + id + '" class="input-control" type="month" value="' + esc(value) + '" />';
   }
+  function stkWarehouseOptions(platform, resultPage) {
+    const coupang = [
+      { value: resultPage ? "韩国Coupang本土店仓" : "local", label: "韩国Coupang本土店仓" },
+      { value: resultPage ? "韩国Coupang海外1店仓" : "o1", label: "韩国Coupang海外1店仓" },
+      { value: resultPage ? "韩国Coupang海外2店仓" : "o2", label: "韩国Coupang海外2店仓" }
+    ];
+    const lazada = [
+      { value: resultPage ? "Lazada新加坡官方仓" : "lzsg", label: "Lazada新加坡官方仓" },
+      { value: resultPage ? "Lazada马来西亚海外仓" : "lzmy", label: "Lazada马来西亚海外仓" },
+      { value: resultPage ? "Lazada菲律宾海外仓" : "lzph", label: "Lazada菲律宾海外仓" }
+    ];
+    return platform === "Lazada" ? lazada : platform === "Coupang" ? coupang : coupang.concat(lazada);
+  }
+  function stkPlatformMatches(platform, type) {
+    if (!platform) return true;
+    return platform === (type.indexOf("lz") === 0 ? "Lazada" : "Coupang");
+  }
   function renderMonthlyStocktake(keep) {
     const reset = keep === "reset";
     const platform = reset ? "" : (keep ? stkVal("stk-platform") : "Coupang");
@@ -3983,12 +4037,8 @@
     $("page-storage").innerHTML =
       '<div class="stk-filter-panel">' +
         '<div class="search-bar">' +
-          stkFilterSelect("stk-platform", "平台", [{ label: "Coupang" }], platform) +
-          stkFilterSelect("stk-warehouse", "仓库", [
-            { value: "local", label: "韩国Coupang本土店仓" },
-            { value: "o1", label: "韩国Coupang海外1店仓" },
-            { value: "o2", label: "韩国Coupang海外2店仓" }
-          ], type) +
+          stkFilterSelect("stk-platform", "平台", [{ label: "Coupang" }, { label: "Lazada" }], platform) +
+          stkFilterSelect("stk-warehouse", "仓库", stkWarehouseOptions(platform, false), type) +
           stkMonthField("stk-month", month) +
         "</div>" +
         '<div class="search-bar stk-actions">' +
@@ -4036,7 +4086,7 @@
     }
     if (showMessage === true) {
       if (!state.stk.queried) { showToast("请先点击查询", "error"); return; }
-      const matched = stkRowsForQuery(type, month).filter(function (row) { return (!platform || platform === "Coupang") && (!sku || row.sku.toLowerCase().indexOf(sku) >= 0); });
+      const matched = stkRowsForQuery(type, month).filter(function (row) { return stkPlatformMatches(platform, type) && (!sku || row.sku.toLowerCase().indexOf(sku) >= 0); });
       if (!matched.length) { showToast("无需盘点", "error"); return; }
       state.stk.reportFetched[type + "|" + month] = true;
       const rec = stkReconcile(type, month);
@@ -4055,7 +4105,7 @@
     if (showMessage) state.stk.listPage = 1;
     const reportReady = !!state.stk.reportFetched[type + "|" + month];
     const rec = stkReconcile(type, month);
-    const rows = stkRowsForQuery(type, month).filter(function (row) { return (!platform || platform === "Coupang") && (!sku || row.sku.toLowerCase().indexOf(sku) >= 0); });
+    const rows = stkRowsForQuery(type, month).filter(function (row) { return stkPlatformMatches(platform, type) && (!sku || row.sku.toLowerCase().indexOf(sku) >= 0); });
     const reconciled = reportReady && !!rec.completed;
     state.stk.formal = reconciled && !rec.running;
     state.stk.listSnapshot = { rows: rows, type: type, reconciled: reconciled, reportReady: reportReady };
@@ -4146,7 +4196,7 @@
     const coded = nextStocktakeResultId(month, platform, warehouse);
     const result = {
       id: coded.id, letter: coded.letter, seq: coded.seq, platform: platform, warehouse: warehouse, dimension: "月度汇总", month: month,
-      typeName: type === "local" ? "Coupang本土店月度盘点" : "Coupang海外店月度盘点",
+      typeName: isStkLocalType(type) ? (type.indexOf("lz") === 0 ? "Lazada月度盘点" : "Coupang本土店月度盘点") : "Coupang海外店月度盘点",
       pending: pending, status: pending ? "待生成单据" : "已完成", docGenCondition: "", siteSummaryCondition: "是",
       created: stkNow(), type: type, rows: rows, generationAttempt: false, generatedDocumentCount: 0, generationRunning: false
     };
@@ -4159,7 +4209,7 @@
   function stkDetail() {
     return state.stk.results.find(function (row) { return row.id === state.stk.detailId; }) || null;
   }
-  function stkRowKey(type, row) { return [type, row.month, row.sku, type === "local" ? row.scene : ""].join("|"); }
+  function stkRowKey(type, row) { return [type, row.month, row.sku, isStkLocalType(type) ? row.scene : ""].join("|"); }
   function resultGeneratedImpact(result, row) {
     const key = stkRowKey(result.type, row);
     return state.stk.docs.filter(function (doc) { return doc.resultId === result.id; }).reduce(function (sum, doc) {
@@ -4168,7 +4218,7 @@
   }
   function detailRows(result) {
     return (result.rows || []).map(function (row) {
-      if (result.type === "local") {
+      if (isStkLocalType(result.type)) {
         const system = Number(row.system) || 0;
         const diff = Number(row.report) - system;
         const direction = stkAdjustDirection(diff, row.adjustable);
@@ -4194,7 +4244,7 @@
     });
   }
   function stkScenes(result, row) {
-    if (result.type !== "local") return { firstScene: "盘点", secondScene: "平台仓报告差异调整", note: "盘点结果 " + result.id + " 自动生成" };
+    if (!isStkLocalType(result.type)) return { firstScene: "盘点", secondScene: "平台仓报告差异调整", note: "盘点结果 " + result.id + " 自动生成" };
     const map = {
       "调拨入库": { firstScene: "备货", secondScene: "待调查调整", note: "Coupang火箭仓备货接收平台报告之间的差异调整" },
       "销售出库": { firstScene: "销售", secondScene: "待调查调整", note: "Coupang火箭仓销售出库差异调整（平台报告之间导致出库差异）" },
@@ -4213,7 +4263,7 @@
     const prefix = row.direction === "其他入库" ? "OIB" : "OOB";
     const revision = result.id.split("-").pop();
     const suffix = revision === "001" ? "" : "-R" + revision;
-    if (result.type === "local") {
+    if (isStkLocalType(result.type)) {
       const sequences = { "调拨入库": "001", "销售出库": "002", "退货入库": "003", "调拨出库": "004" };
       return prefix + dateKey + (sequences[row.scene] || "999") + suffix;
     }
@@ -4265,12 +4315,8 @@
     $("page-storage").innerHTML =
       '<div class="stk-filter-panel">' +
         '<div class="search-bar">' +
-          stkFilterSelect("res-platform", "平台", [{ label: "Coupang" }], platform) +
-          stkFilterSelect("res-warehouse", "仓库", [
-            { label: "韩国Coupang本土店仓" },
-            { label: "韩国Coupang海外1店仓" },
-            { label: "韩国Coupang海外2店仓" }
-          ], warehouse) +
+          stkFilterSelect("res-platform", "平台", [{ label: "Coupang" }, { label: "Lazada" }], platform) +
+          stkFilterSelect("res-warehouse", "仓库", stkWarehouseOptions(platform, true), warehouse) +
           stkMonthField("res-month", month) +
           stkFilterSelect("res-status", "状态", [
             { label: "待生成单据" },
@@ -4292,7 +4338,7 @@
     if (!r) { switchPage("stocktakeResults"); return; }
     ensureResultDocuments(r);
     const pendingRows = detailDiffRows(r);
-    const isLocal = r.type === "local";
+    const isLocal = isStkLocalType(r.type);
     const head = "<tr><th>站点</th><th>仓库</th><th>当地店铺日期</th><th>系统SKU</th><th>业务分类</th><th class=\"num\">报告流水数量</th><th class=\"num\">系统流水数量</th><th class=\"num\">报告期初数量</th><th class=\"num\">报告期末数量</th><th class=\"num\">系统期末数量</th><th class=\"num\">差异数量</th><th>调整单据类型</th><th>明细状态</th><th>生成单据号</th><th>异常信息</th></tr>";
     const sized = pageSlice(pendingRows, state.stk.detailPage, state.stk.detailPageSize);
     state.stk.detailPage = sized.page;
@@ -4336,7 +4382,7 @@
         };
       }
       groups[groupKey].items.push({
-        rowKey: stkRowKey(result.type, row), sku: row.sku, name: row.name || row.sku, scene: result.type === "local" ? row.scene : "",
+        rowKey: stkRowKey(result.type, row), sku: row.sku, name: row.name || row.sku, scene: isStkLocalType(result.type) ? row.scene : "",
         quantity: Math.abs(row.diff), impact: row.direction === "其他入库" ? Math.abs(row.diff) : -Math.abs(row.diff), inventorySystem: "公共"
       });
     });
@@ -5056,6 +5102,12 @@
       refreshStkPage(key);
       return;
     }
+    if (e.target && e.target.id === "res-platform") {
+      const warehouseEl = $("res-warehouse");
+      if (warehouseEl) warehouseEl.value = "";
+      renderResultsPage();
+      return;
+    }
     if (e.target && /-reportTime(Start|End)$/.test(e.target.id)) {
       const prefix = e.target.id.replace(/-reportTime(Start|End)$/, "");
       const startEl = $(prefix + "-reportTimeStart");
@@ -5076,6 +5128,11 @@
     if (e.target && (e.target.id === "stk-platform" || e.target.id === "stk-warehouse" || e.target.id === "stk-month")) {
       state.stk.queried = false;
       state.stk.formal = false;
+      if (e.target.id === "stk-platform") {
+        const warehouseEl = $("stk-warehouse");
+        if (warehouseEl) warehouseEl.value = "";
+        renderMonthlyStocktake(true);
+      }
       return;
     }
     if (e.target && e.target.id === "stk-site-summary") {
